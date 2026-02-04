@@ -1,0 +1,11 @@
+export { Button } from "./Button";
+export { Section } from "./Section";
+export { Hero } from "./Hero";
+export { OQueVaiAprender } from "./OQueVaiAprender";
+export { Lacador } from "./Lacador";
+export { Comparacao } from "./Comparacao";
+export { Preco } from "./Preco";
+export { Garantia } from "./Garantia";
+export { Bio } from "./Bio";
+export { FAQ } from "./FAQ";
+export { Footer } from "./Footer";
